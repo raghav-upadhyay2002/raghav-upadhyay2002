@@ -1,75 +1,89 @@
-# Hi there, I'm Raghav Upadhyay 👋
+# Hi, I'm Raghav Upadhyay 👋
 
-## 🤖 AI Engineer | ML Researcher | NLP Enthusiast
+## 🤖 AI Engineer — LLMs · RAG · Production ML
 
-I build intelligent systems that turn raw data into real-world impact — from RAG pipelines and LLM applications to predictive models and NLP research.
+I build **production-grade LLM systems**: RAG pipelines with hybrid retrieval and reranking, hallucination detection, LLM-as-a-judge evaluation, and CI pipelines that fail the build when quality drops. M.S. Data Science @ University of Arizona (May 2026). **Open to full-time AI / ML Engineer roles in the US.**
 
----
-
-## 🚀 What I'm Working On
-
-- 🔍 **[AskMyDocs](https://github.com/raghav-upadhyay2002/AskMyDocs)** — A RAG-based Q&A system where users upload PDFs and get answers with exact source citations
-- ✈️ **[RUL Prediction with LSTM](https://github.com/raghav-upadhyay2002/RUL-prediction-using-LSTM-for-Aircraft-Engine)** — Predicting Remaining Useful Life of aircraft engines using deep learning on the NASA CMAPSS dataset
-- 🌐 **[Portfolio](https://raghavupadhyay.org)** — Showcasing my projects, writing, and AI work
+🔗 [Portfolio](https://raghavupadhyay.org) · [LinkedIn](https://www.linkedin.com/in/raghavupadhya2002/) · 🚀 [Try AskMyDocs live](https://huggingface.co/spaces/raghavupadhyay/askmydocs)
 
 ---
 
-## 🧠 AI & ML Stack
+## 🚀 Flagship Projects
 
-**Languages & Frameworks**
+### 🔍 [AskMyDocs](https://github.com/raghav-upadhyay2002/AskMyDocs) — Production-Grade RAG with CI-Gated Evaluation
+**[▶ Live demo on Hugging Face Spaces](https://huggingface.co/spaces/raghavupadhyay/askmydocs)**
+
+Ask questions over your PDFs and get grounded, citation-tagged answers.
+- **Hybrid retrieval**: ChromaDB vector similarity (60%) + BM25 keyword scoring (40%), re-ranked top-10 → top-3 with a cross-encoder (`ms-marco-MiniLM-L-6-v2`)
+- **Hallucination detection** flags any answer lacking inline citations; versioned prompt templates (default / strict / concise)
+- **LLM-as-a-judge eval harness** (faithfulness, relevance, citation rate) wired into **GitHub Actions** — the build fails if faithfulness < 0.70, relevance < 0.70, or citation rate < 0.80
+- Swappable modules: loader · chunker · embedder · vectorstore · reranker · llm · prompts · pipeline
+
+`Python` `LLaMA (Groq)` `ChromaDB` `BM25` `Cross-Encoder` `GitHub Actions` `Gradio`
+
+### 🌐 LLM-Generated Social Networks — Cross-Cultural Study (M.S. Capstone)
+Replicated and extended an **ICWSM 2025** paper (Chang et al.) on whether LLMs generate structurally realistic social networks.
+- 4 prompting methods × 4 cultures × 4 prompt languages × 3 GPT-4.1 model tiers × 2 seeds = **96+ verified conditions**
+- Quantified inter-model divergence via pairwise edge distance (4.1↔mini = 0.074, 4.1↔nano = 0.119); identified **political affiliation as the dominant homophily dimension**
+
+`OpenAI API (GPT-4.1)` `NetworkX` `pandas` `Matplotlib`
+
+### ✈️ [RUL Prediction with LSTM](https://github.com/raghav-upadhyay2002/RUL-prediction-using-LSTM-for-Aircraft-Engine) — Uncertainty-Aware Predictive Maintenance
+Four LSTM architectures benchmarked on NASA C-MAPSS for turbofan Remaining Useful Life.
+- **Monte Carlo Dropout + Deep Ensembles** for uncertainty quantification (mean − 2σ risk-adjusted decisions)
+- Gradient-based **XAI** with temporal attention heatmaps; ipywidgets dashboard with tiered maintenance alerts and zero-shot cross-dataset transfer
+
+`PyTorch` `TensorFlow` `scikit-learn` `NASA C-MAPSS`
+
+---
+
+## 🗂️ More Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| [Commonsense Reasoning Eval](https://github.com/raghav-upadhyay2002/-Evaluation-of-Commonsense-Reasoning-Using-Pre-trained-Language-Models) | Benchmarking RoBERTa-MNLI & OPT-1.3B on commonsense tasks (PIQA) | Transformers, PyTorch |
+| [Hate Speech Detection](https://github.com/raghav-upadhyay2002/Text-Classification) | Text classification for content moderation, 92% accuracy | scikit-learn, NLP |
+| [Text Summarizer](https://github.com/raghav-upadhyay2002/text-summarizer) | Automatic text summarization pipeline | Python, NLP |
+| [Spam Detector](https://github.com/raghav-upadhyay2002/Spam-Detector-Annotation) | Email spam classification with annotation methodology | Naive Bayes, NLP |
+
+---
+
+## 🧠 Stack
+
+**LLMs & RAG**
+
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat&logo=openai&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-5C2D91?style=flat)
+![LangChain-free](https://img.shields.io/badge/RAG_from_scratch-0A0A0A?style=flat)
+
+**ML / Deep Learning**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 
-**Specializations**
+**MLOps & Infra**
 
-- 🗣️ **NLP & LLMs** — Transformers, RAG, prompt engineering, commonsense reasoning evaluation
-- 📈 **Predictive Modeling** — LSTM, time-series forecasting, anomaly detection
-- 🧩 **Classical ML** — SVMs, Random Forests, Decision Trees, Naive Bayes
-- 📄 **Document AI** — PDF parsing, semantic search, vector embeddings
-- 📊 **Data Analysis** — pandas, NumPy, Matplotlib, Seaborn, R
-
-**Tools & Infrastructure**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-web-services&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-
----
-
-## 🗂️ Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| [AskMyDocs](https://github.com/raghav-upadhyay2002/AskMyDocs) | RAG Q&A system with source-cited answers from PDFs | Python, LLM, Vector Search |
-| [RUL Prediction (LSTM)](https://github.com/raghav-upadhyay2002/RUL-prediction-using-LSTM-for-Aircraft-Engine) | Aircraft engine life prediction with LSTM | PyTorch, Jupyter |
-| [Commonsense Reasoning Eval](https://github.com/raghav-upadhyay2002/-Evaluation-of-Commonsense-Reasoning-Using-Pre-trained-Language-Models) | Benchmarking pre-trained LMs on commonsense tasks | Transformers, NLP |
-| [Text Summarizer](https://github.com/raghav-upadhyay2002/text-summarizer) | Automatic text summarization pipeline | Python, NLP |
-| [Sentiment Analysis](https://github.com/raghav-upadhyay2002/Sentiment-Analysis-Annotation.pdf) | Sentiment annotation and classification | NLP, Jupyter |
-| [Spam Detector](https://github.com/raghav-upadhyay2002/Spam-Detector-Annotation) | Email spam classification with annotation | Naive Bayes, NLP |
-| [SubSim ML](https://github.com/raghav-upadhyay2002/Life-Simulator-for-Submarines-using-ML) | Submarine life simulator powered by ML decision-making | Python, ML |
+![Hugging Face Spaces](https://img.shields.io/badge/HF_Spaces-FFD21E?style=flat&logo=huggingface&logoColor=black)
 
 ---
 
 ## 📚 Research Interests
 
-- Retrieval-Augmented Generation (RAG) and grounded AI
-- LLM evaluation and commonsense reasoning benchmarks
-- Time-series anomaly detection and predictive maintenance
-- NLP annotation methodologies and inter-annotator agreement
-- AI for healthcare and mental health applications
+- Retrieval-Augmented Generation and grounded, citation-faithful AI
+- LLM evaluation: LLM-as-a-judge, hallucination detection, CI-gated quality
+- Uncertainty quantification and explainability for deep learning
+- LLM-based social simulation and computational social science
 
 ---
 
-## 📫 Connect With Me
+## 📫 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/raghav-upadhyay-8288421ba)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://raghavupadhyay.org)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/raghav_upadhyay2002)
-
----
-
-*"The goal of AI is not to replace human intelligence but to amplify it."*
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raghavupadhya2002/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=googlechrome&logoColor=white)](https://raghavupadhyay.org)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:raghav0408upadhyay@gmail.com)
