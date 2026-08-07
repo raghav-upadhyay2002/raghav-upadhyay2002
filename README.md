@@ -4,7 +4,7 @@
 
 I build **production-grade LLM systems**: RAG pipelines with hybrid retrieval and reranking, hallucination detection, LLM-as-a-judge evaluation, and CI pipelines that fail the build when quality drops. M.S. Data Science @ University of Arizona (May 2026). **Open to full-time AI / ML Engineer roles in the US.**
 
-🔗 [Portfolio](https://raghavupadhyay.org) · [LinkedIn](https://www.linkedin.com/in/raghavupadhya2002/) · 🚀 [Try AskMyDocs live](https://huggingface.co/spaces/raghavupadhyay/askmydocs)
+🔗 [Portfolio](https://raghavupadhyay.org) · · 🚀 [Try AskMyDocs live](https://huggingface.co/spaces/raghavupadhyay/askmydocs)
 
 ---
 
