@@ -6,7 +6,7 @@ I build **production-grade LLM systems**: RAG pipelines with hybrid retrieval an
 
 🔗 [Portfolio](https://raghavupadhyay.org) · 📄 [Paper on arXiv](https://arxiv.org/abs/2605.12898) · 🚀 [Try AskMyDocs live](https://huggingface.co/spaces/raghavupadhyay/askmydocs)
 
-`7+ AI/ML projects` `192+ networks generated` `1 live LLM app` `1 first-author paper — under review, NeurIPS 2026`
+`7+ AI/ML projects` `192+ networks generated` `1 live LLM app` 
 
 ---
 
